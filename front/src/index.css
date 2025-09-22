@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.btnAdd{
+    @apply w-auto rounded-xl bg-green-600 px-4 py-3 text-white text-sm flex items-center justify-center gap-2 hover:bg-green-700
+}
+
+.btn{@apply w-auto h-auto rounded-md flex items-center justify-center}
+.th{@apply pb-4 px-4 text-sm text-start font-semibold}
+.td{@apply text-gray-600 py-3 px-4 text-sm text-start}
+.registerForm{@apply w-[30%] h-auto flex flex-col p-6 rounded-md shadow-md border border-gray-100}
+.input{@apply w-full h-[3.5vw] px-4 text-sm border border-gray-100 rounded-md}
+.btnRegister{@apply w-full h-auto px-4 py-3 rounded-md bg-green-600 text-sm text-white}
+.contentInput{@apply w-full flex flex-col items-start justify-center gap-1}
+.mainAuth{@apply w-full h-screen flex flex-col items-center justify-center gap-4}
+.containerEvent{@apply w-full h-screen flex flex-wrap items-start justify-start gap-4 rounded-xl pt-4 overflow-y-auto}
+.cardEvent{@apply w-[32%] h-auto bg-white rounded-3xl shadow-md shadow-gray-200 p-4 flex flex-col}
+.cardEventFooter{@apply w-full h-auto flex items-center justify-start mt-4 pt-3 gap-2 border-t border-gray-100}
+
+/* === Modal Global === */
+#modal {
+  @apply fixed inset-0 z-50 w-full h-screen flex items-center justify-center bg-black/50 
+         transition-opacity duration-300;
+}
+
+/* === Modal Content === */
+#modalContent {
+  @apply bg-white w-[60%] h-auto flex flex-col p-7 rounded-2xl 
+         transition-all duration-300 transform;
+}
+
+/* === Modal Header === */
+.modal-header-event {
+  @apply w-full flex items-center justify-between mb-2;
+}
+
+.modal-header-event h3 {
+  @apply text-xl font-bold;
+}
+
+/* === Bouton de fermeture === */
+.btnClose {
+  @apply w-[2.5vw] h-[2.5vw] flex items-center justify-center bg-transparent 
+         hover:bg-gray-50 rounded-full text-red-600;
+}
+
+/* === Layout principal du formulaire === */
+.modal-body-event {
+  @apply w-full flex gap-7 items-stretch;
+}
+
+/* === Colonne gauche === */
+.modal-left-event {
+  @apply w-[50%] flex flex-col py-4 gap-4;
+}
+
+/* === Groupe d’inputs === */
+.form-group-event {
+  @apply w-full flex flex-col items-start justify-center gap-1;
+}
+
+.form-group-event label {
+  @apply text-sm;
+}
+
+/* === Input générique === */
+.input-text {
+  @apply w-full h-[3vw] px-4 text-sm border shadow-sm border-gray-200 rounded-md;
+}
+
+/* === Textarea === */
+.textarea-event {
+  @apply resize-none min-h-[10vw] w-full px-4 text-sm border shadow-sm border-gray-200 rounded-md;
+}
+
+/* === Colonne droite (image preview) === */
+.modal-right-event {
+  @apply w-[50%] h-auto flex flex-col gap-4 items-center justify-center 
+         overflow-hidden rounded-xl bg-gray-50 relative;
+}
+
+.modal-right-event img {
+  @apply w-full h-full rounded-xl object-cover shadow-lg border-4 border-white;
+}
+
+.image-footer-event {
+  @apply absolute p-2 rounded-xl z-50 bottom-4 w-[90%] h-auto bg-white 
+         flex items-center justify-between;
+}
+
+.image-footer-event span {
+  @apply text-sm font-semibold ml-4;
+}
+
+.image-footer-event button {
+  @apply bg-green-600 shadow-md py-2 px-2 rounded-xl text-sm hover:bg-green-700;
+}
+
+/* === Bouton principal === */
+.btn-submit-event {
+  @apply w-[25%] h-auto px-4 py-3 bg-green-600 text-white 
+         rounded-xl text-sm hover:bg-green-700;
+}
+
+/* === Footer du formulaire === */
+.modal-footer-event {
+  @apply w-full mt-6 flex justify-center;
+}
+
+#modalContDelTask {
+    @apply bg-white w-[30%] h-auto flex flex-col p-7 rounded-2xl
+    transform
+}
